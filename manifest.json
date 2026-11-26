@@ -1,6 +1,6 @@
 {
-  "name": "VidéoPrivée",
-  "short_name": "VidéoPrivée",
+  "name": "HeuusssVIDEOPrivée",
+  "short_name": "HeuusssVIDEO",
   "description": "Application privée pour envoyer des vidéos sur plusieurs plateformes",
   "start_url": "./index.html",
   "display": "standalone",
